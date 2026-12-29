@@ -41,7 +41,7 @@
 
 `Next.js 16` · `React 19` · `TypeScript` · `Tailwind CSS v4` · `SQLite`
 
-[💻 الكود على GitHub](https://github.com/mostafarady29/mawaid) · [🔗 المشروع على مستقل](https://mostaql.com/portfolio/3995956)
+[🌐 تجربة مباشرة](https://mawaid.onrender.com) · [💻 الكود على GitHub](https://github.com/mostafarady29/mawaid) · [🔗 المشروع على مستقل](https://mostaql.com/portfolio/3995956)
 
 ---
 
@@ -59,7 +59,7 @@
 
 `Next.js 16` · `React 19` · `TypeScript` · `Tailwind CSS v4` · `SQLite`
 
-[💻 الكود على GitHub](https://github.com/mostafarady29/maeda) · [🔗 المشروع على مستقل](https://mostaql.com/portfolio/3995957)
+[🌐 تجربة مباشرة](https://maeda.onrender.com) · [💻 الكود على GitHub](https://github.com/mostafarady29/maeda) · [🔗 المشروع على مستقل](https://mostaql.com/portfolio/3995957)
 
 ## 🛠️ التقنيات
 
