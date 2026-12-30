@@ -9,6 +9,15 @@
 <a href="https://mostaql.com/u/Mostafa_rady_mo">
   <img src="https://img.shields.io/badge/Mostaql-Mostafa__rady__mo-1F8A70?style=for-the-badge" alt="Mostaql Profile" />
 </a>
+<a href="https://kafiil.com/u/mostafa_rady9">
+  <img src="https://img.shields.io/badge/Kafiil-mostafa__rady9-2B7DE9?style=for-the-badge" alt="Kafiil Profile" />
+</a>
+<a href="https://nafezly.com/u/Mostafa_Rady_mohamed">
+  <img src="https://img.shields.io/badge/Nafezly-Mostafa__Rady-6C3FC5?style=for-the-badge" alt="Nafezly Profile" />
+</a>
+<a href="https://khamsat.com/user/mostafarady9">
+  <img src="https://img.shields.io/badge/Khamsat-mostafarady9-FF6B2C?style=for-the-badge" alt="Khamsat Profile" />
+</a>
 <a href="https://github.com/mostafarady29?tab=repositories">
   <img src="https://img.shields.io/badge/GitHub-كل__المستودعات-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Repositories" />
 </a>
@@ -96,6 +105,42 @@
 `Next.js 16` · `React 19` · `TypeScript` · `Tailwind CSS v4` · `SQLite`
 
 [🌐 تجربة مباشرة](https://makhzoon.onrender.com) · [💻 الكود على GitHub](https://github.com/mostafarady29/makhzoon) · [🔗 المشروع على مستقل](https://mostaql.com/portfolio/3997059)
+
+---
+
+<a href="https://github.com/mostafarady29/bunn">
+  <img src="assets/bunn-cover.jpg" alt="بنّ BUNN — نقطة بيع كافيه عربية" width="100%" />
+</a>
+
+### ☕ بنّ (BUNN) — نقطة بيع كافيه عربية
+
+نقطة بيع خفيفة للكافيهات ومحلات المشروبات: الكاشير يختار المشروب من منيو مصوّر، يضيفه للسلة، يسجّل البيع، ويطبع الإيصال — مع خصم تلقائي من المخزون وسجل مبيعات وتوريد. الخادم بـ Node.js (وحدة `http` المدمجة) وقاعدة البيانات SQLite عبر `node:sqlite` بدون أي تبعيات خارجية، والواجهة HTML/CSS/JS عربية RTL.
+
+- بيع آمن بمعاملة ذرّية (`BEGIN IMMEDIATE`) تتحقق من المخزون وتخصمه وتسجّل الإيصال، وترفض الطلب بالكامل لو أي صنف نفد
+- منيو من 9 مشروبات برسومات SVG، بحث وفلترة (ساخن / بارد)، سلة ذكية، وإيصال بتنسيق طباعة مخصص
+- شاشة مخزون وتوريد سريع + ملخص مبيعات الفرع + حماية CSRF بفحص الأصل ونوع المحتوى وترويسات CSP
+
+`Node.js` · `SQLite (node:sqlite)` · `REST API` · `HTML/CSS/JS` · `RTL`
+
+[🌐 تجربة مباشرة](https://bunn.onrender.com) · [💻 الكود على GitHub](https://github.com/mostafarady29/bunn) · [🔗 المشروع على مستقل](https://mostaql.com/portfolio/3998130)
+
+---
+
+<a href="https://github.com/mostafarady29/satr">
+  <img src="assets/satr-cover.jpg" alt="سطر SATR — مختبر ويب تفاعلي" width="100%" />
+</a>
+
+### ⌨️ سطر (SATR) — مختبر ويب تفاعلي لتعلّم HTML وCSS وJavaScript
+
+منصة تعليمية عربية لتعلّم أساسيات تطوير الويب: 6 دروس قصيرة متدرجة، كل درس يشرح فكرة واحدة بكود واقعي ثم يطرح سؤال اختيار من متعدد مع تلميح ذكي، وتُحفظ الدروس المكتملة فعليًا في SQLite عبر REST API. الخادم Node.js بدون تبعيات خارجية والواجهة داكنة RTL متجاوبة.
+
+- مسار من 6 دروس (HTML · CSS · JavaScript) مع تصحيح فوري وتلميح عند الخطأ بدون كشف الإجابة
+- حفظ التقدم في `POST /api` داخل معاملة ذرّية (`INSERT OR IGNORE`) واستكمال تلقائي من أول درس غير مكتمل
+- شريط تقدم ونسبة إنجاز ورسالة «أتممت المسار بالكامل ✓» + حماية CSRF بفحص الأصل ونوع المحتوى وترويسات CSP
+
+`Node.js` · `SQLite (node:sqlite)` · `REST API` · `HTML/CSS/JS` · `RTL`
+
+[🌐 تجربة مباشرة](https://satr-w4dq.onrender.com) · [💻 الكود على GitHub](https://github.com/mostafarady29/satr) · [🔗 المشروع على مستقل](https://mostaql.com/portfolio/3998132)
 
 ## 🛠️ التقنيات
 
